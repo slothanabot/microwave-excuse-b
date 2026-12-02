@@ -22,7 +22,7 @@ import sys
 
 LINE = (
     "My heating element called in sick, so I did the only job "
-    "I had left: I gave your leftovers a spin class."
+    "I had left: I gave your leftovers a spin class, towel included."
 )
 
 OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
